@@ -5,37 +5,37 @@
     "012643": {
       "t0": 1.1489,
       "nav": 1.1479,
-      "source": "https://fundsresearch.investments.hsbc.com.cn/rbwm/QuickRank.aspx?fund=%E6%8C%87%E6%95%B0&pageSize=2147483647",
+      "source": "https://fund.eastmoney.com/f10/lsjz_012643.html",
       "date": "2026-12-24",
-      "status": "已核实12/24正式净值"
+      "status": "已核实正式净值 · 2026-12-24"
     },
     "003095": {
       "t0": 1.8375,
-      "nav": 1.8438,
-      "source": "https://finance.sina.com.cn/fund/quotesold/003095/bc.shtml",
-      "date": "2026-12-23",
-      "status": "12/24正式净值暂未核实；显示最近已确认净值"
+      "nav": 1.8539,
+      "source": "https://fund.eastmoney.com/f10/lsjz_003095.html",
+      "date": "2026-12-24",
+      "status": "已核实正式净值 · 2026-12-24"
     },
     "161725": {
       "t0": 0.6144,
       "nav": 0.6165,
-      "source": "https://fundapi.eastmoney.com/fundtradenew.aspx",
+      "source": "https://fund.eastmoney.com/f10/lsjz_161725.html",
       "date": "2026-12-24",
-      "status": "已核实12/24正式净值"
+      "status": "已核实正式净值 · 2026-12-24"
     },
     "260108": {
       "t0": 1.606,
-      "nav": 1.577,
-      "source": "https://fund.stockstar.com/notes.htm",
-      "date": "2026-12-23",
-      "status": "12/24正式净值暂未核实；显示最近已确认净值"
+      "nav": 1.575,
+      "source": "https://fund.eastmoney.com/f10/lsjz_260108.html",
+      "date": "2026-12-24",
+      "status": "已核实正式净值 · 2026-12-24"
     },
     "110011": {
       "t0": 4.1076,
-      "nav": 4.1761,
-      "source": "https://fund.stockstar.com/netvalue.htm",
-      "date": "2026-12-23",
-      "status": "12/24正式净值暂未核实；显示最近已确认净值"
+      "nav": 4.1562,
+      "source": "https://fund.eastmoney.com/f10/lsjz_110011.html",
+      "date": "2026-12-24",
+      "status": "已核实正式净值 · 2026-12-24"
     }
   },
   "history": [
@@ -73,7 +73,10 @@
     {
       "date": "2026-12-24",
       "012643": 1.1479,
-      "161725": 0.6165
+      "161725": 0.6165,
+      "003095": 1.8539,
+      "260108": 1.575,
+      "110011": 4.1562
     }
   ],
   "executed": []
