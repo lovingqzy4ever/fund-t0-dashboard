@@ -1,0 +1,39 @@
+name: Daily fund NAV update
+
+on:
+  schedule:
+    - cron: "15 9 * * *"
+      timezone: Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out dashboard
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Fetch latest published NAVs
+        run: python update_nav.py
+      - name: Render dashboard
+        run: |
+          python 更新基金报告.py
+          python 绘制基金走势.py
+          cp 基金组合_T0阈值监控台_优化Demo.html index.html
+      - name: Save refreshed report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add '基金T0净值记录.json' index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh daily fund NAV report"
+            git push
+          fi
