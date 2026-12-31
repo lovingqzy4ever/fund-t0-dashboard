@@ -5,37 +5,37 @@
     "012643": {
       "t0": 1.1489,
       "nav": 1.1686,
-      "source": "https://quote.cfi.cn/jjjz/136234/012643.html",
+      "source": "https://fund.eastmoney.com/f10/lsjz_012643.html",
       "date": "2026-12-30",
-      "status": "已核实12/30正式净值"
+      "status": "已核实正式净值 · 2026-12-30"
     },
     "003095": {
       "t0": 1.8375,
       "nav": 1.8046,
-      "source": "https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=003095",
+      "source": "https://fund.eastmoney.com/f10/lsjz_003095.html",
       "date": "2026-12-30",
-      "status": "已核实12/30正式净值"
+      "status": "已核实正式净值 · 2026-12-30"
     },
     "161725": {
       "t0": 0.6144,
-      "nav": 0.631,
-      "source": "https://xueqiu.com/S/SZ161725/time?page=1",
+      "nav": 0.6306,
+      "source": "https://fund.eastmoney.com/f10/lsjz_161725.html",
       "date": "2026-12-30",
-      "status": "平台披露净值日期12/30；待基金公司历史净值页复核"
+      "status": "已核实正式净值 · 2026-12-30"
     },
     "260108": {
       "t0": 1.606,
       "nav": 1.587,
-      "source": "https://www.igwfmc.com/main/jjcp/product.html",
+      "source": "https://fund.eastmoney.com/f10/lsjz_260108.html",
       "date": "2026-12-30",
-      "status": "已核实12/30正式净值"
+      "status": "已核实正式净值 · 2026-12-30"
     },
     "110011": {
       "t0": 4.1076,
-      "nav": 4.1748,
-      "source": "https://fund.eastmoney.com/110011.html?fund=110011",
-      "date": "2026-12-29",
-      "status": "QDII尚未披露12/30正式净值，沿用12/29"
+      "nav": 4.2245,
+      "source": "https://fund.eastmoney.com/f10/lsjz_110011.html",
+      "date": "2026-12-30",
+      "status": "已核实正式净值 · 2026-12-30"
     }
   },
   "history": [
@@ -103,8 +103,9 @@
       "date": "2026-12-30",
       "012643": 1.1686,
       "003095": 1.8046,
-      "161725": 0.631,
-      "260108": 1.587
+      "161725": 0.6306,
+      "260108": 1.587,
+      "110011": 4.2245
     }
   ],
   "executed": []
